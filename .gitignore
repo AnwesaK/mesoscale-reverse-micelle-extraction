@@ -1,0 +1,6 @@
+a.out
+*.o
+*.mod
+fort.*
+*.eps
+.DS_Store

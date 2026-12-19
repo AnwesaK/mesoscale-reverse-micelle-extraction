@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software archive and the accompanying published article."
+authors:
+  - family-names: "Karmakar"
+    given-names: "Anwesa"
+    orcid: "https://orcid.org/0000-0002-6628-016X"
+    affiliation: "Institut de Chimie Séparative de Marcoule (ICSM), CEA, CNRS, Université de Montpellier, ENSCM"
+title: "Mesoscale Reverse-Micelle Modelling of Liquid–Liquid Extraction of Rare Earth Salts (Fortran & Gnuplot)"
+version: "1.0.0"
+date-released: 2026-12-19
+license: "MIT"
+repository-code: "https://github.com/AnwesaK/mesoscale-reverse-micelle-extraction"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Karmakar"
+      given-names: "Anwesa"
+      orcid: "https://orcid.org/0000-0002-6628-016X"
+    - family-names: "Duvail"
+      given-names: "Magali"
+    - family-names: "Bley"
+      given-names: "Michael"
+    - family-names: "Zemb"
+      given-names: "Thomas"
+    - family-names: "Dufrêche"
+      given-names: "Jean-François"
+  title: "Combined supramolecular and mesoscale modelling of liquid–liquid extraction of rare earth salts"
+  journal: "Colloids and Surfaces A: Physicochemical and Engineering Aspects"
+  volume: "555"
+  start: 713
+  end: 727
+  year: 2018
+  doi: "10.1016/j.colsurfa.2018.07.013"
