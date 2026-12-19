@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25417034.svg)](https://doi.org/10.5281/zenodo.25417034)
+
 # Combined Supramolecular and Mesoscale Modelling of Liquid–Liquid Extraction of Rare Earth Salts
 
 Fortran solvers and Gnuplot visualization scripts for modelling weak reverse-micellar self-assembly and liquid–liquid extraction of lanthanide salts ($\mathrm{Eu(NO_3)_3}$) by malonamide extractants (DMDOHEMA in heptane) in the Winsor II regime.
