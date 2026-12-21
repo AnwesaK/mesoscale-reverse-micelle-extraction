@@ -1,4 +1,4 @@
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25417034.svg)](https://doi.org/10.5281/zenodo.25417034)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25472638.svg)](https://doi.org/10.5281/zenodo.25472638)
 
 # Combined Supramolecular and Mesoscale Modelling of Liquid–Liquid Extraction of Rare Earth Salts
 
